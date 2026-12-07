@@ -41,7 +41,7 @@ body { background: var(--g-cream); color: var(--g-ink); }
 .head .gnav a[aria-current="page"], .head .gdrop.is-cur > .gdrop-t { color: var(--g-green-d) !important; }
 .head .gdrop-m a { font-size: 13.5px !important; color: #2f2b26 !important; }
 .head .cta { align-items: center; min-height: 43px; padding: 10px 24px !important; border: 1px solid var(--g-coral) !important; border-radius: 999px !important; background: var(--g-coral) !important; color: #fff !important;
-  font-size: 14px !important; font-weight: 700 !important; letter-spacing: .05em !important; box-shadow: 0 8px 18px rgba(226, 107, 85, .22) !important; }
+  font-size: 16px !important; font-weight: 700 !important; letter-spacing: .05em !important; box-shadow: 0 8px 18px rgba(226, 107, 85, .22) !important; }
 .head .cta:hover { background: var(--g-coral-d) !important; border-color: var(--g-coral-d) !important; }
 .head .burger { border: 1px solid #e9e3da !important; border-radius: 10px !important; background: #fff !important; }
 .cta-in-menu { background: var(--g-coral) !important; color: #fff !important; }
@@ -59,15 +59,15 @@ body .foot { background: #fff !important; color: #2f3c4f !important; border-top:
 body .foot a, body .foot h4, body .foot .brand .name { color: #2f3c4f !important; }
 body .foot .foot-addr, body .foot .brand .en, body .foot .copy, body .foot .copy span, body .foot .copy a { color: #5d6878 !important; }
 body .foot .copy { border-top: 1px solid #f1e9dd !important; }
-body .foot h4 { font-size: 13px !important; font-weight: 700 !important; letter-spacing: .1em !important; }
+body .foot h4 { font-size: 13.5px !important; font-weight: 700 !important; letter-spacing: .1em !important; }
 body .foot li a { font-size: 13.5px !important; }
-body .foot .foot-addr { margin-top: 16px; font-size: 12.5px !important; line-height: 2 !important; }
+body .foot .foot-addr { margin-top: 16px; font-size: 13.5px !important; line-height: 2 !important; }
 body .foot .brand { display: flex; align-items: center; gap: 8px; }
 body .foot .brand .mark { width: 72px; height: auto; }
 body .foot .brand .tx { display: block; }
 body .foot .brand .name { display: block; font-size: 20px !important; font-weight: 700 !important; letter-spacing: .22em !important; line-height: 1.25 !important; }
 body .foot .brand .en { display: block; font-size: 9px !important; letter-spacing: .28em !important; line-height: 1.25 !important; }
-body .foot .foot-sub { font-size: 12px; color: #8d857c !important; }
+body .foot .foot-sub { font-size: 13.5px; color: #8d857c !important; }
 
 /* ---------- FV（page-fv）：保育園の design-system.css と同じ色 ---------- */
 .page-fv { background: var(--g-green-bg) !important; font-family: var(--g-gothic); }
@@ -92,9 +92,9 @@ body .foot .foot-sub { font-size: 12px; color: #8d857c !important; }
 .page-fv.is-top .page-fv-copy h1 em { font-style: normal; color: #ffd9a8; }
 .page-fv .pfv-badges { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
 .page-fv .pfv-badges li { display: flex; flex-direction: column; padding: 8px 16px; border: 1px solid rgba(255, 255, 255, .7); border-radius: 12px; background: rgba(255, 255, 255, .12); color: #fff; line-height: 1.4; }
-.page-fv .pfv-badges b { font-size: 15px; color: #fff; }
-.page-fv .pfv-badges small { font-size: 11.5px; color: rgba(255, 255, 255, .88); }
-.page-fv .pfv-note { margin: 14px 0 0; font-size: 13px; color: rgba(255, 255, 255, .92); text-shadow: 0 2px 10px #071719aa; }
+.page-fv .pfv-badges b { font-size: 16px; color: #fff; }
+.page-fv .pfv-badges small { font-size: 13.5px; color: rgba(255, 255, 255, .88); }
+.page-fv .pfv-note { margin: 14px 0 0; font-size: 13.5px; color: rgba(255, 255, 255, .92); text-shadow: 0 2px 10px #071719aa; }
 @media (max-width: 700px) {
   .page-fv.is-top .page-fv-copy h1 { font-size: clamp(26px, 7.4vw, 32px); color: var(--g-ink) !important; }
   .page-fv.is-top .page-fv-copy h1 em { color: var(--g-coral-d); }

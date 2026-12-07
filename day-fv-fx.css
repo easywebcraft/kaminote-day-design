@@ -40,7 +40,7 @@
 
 /* ---------- ことばの吹き出し（トップだけ） ---------- */
 .fx-hello { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
-.fx-bubble { position: absolute; padding: .5em 1.05em; border-radius: 999px; background: #fff; border: 1.5px solid rgba(79,127,99,.28); box-shadow: 0 8px 20px rgba(47,52,48,.10); color: #3d6a50; font-size: 15px; font-weight: 700; letter-spacing: .03em; white-space: nowrap; line-height: 1.3; opacity: 0; animation: fx-say 12.5s ease-in-out infinite; }
+.fx-bubble { position: absolute; padding: .5em 1.05em; border-radius: 999px; background: #fff; border: 1.5px solid rgba(79,127,99,.28); box-shadow: 0 8px 20px rgba(47,52,48,.10); color: #3d6a50; font-size: 16px; font-weight: 700; letter-spacing: .03em; white-space: nowrap; line-height: 1.3; opacity: 0; animation: fx-say 12.5s ease-in-out infinite; }
 .fx-bubble::after { content: ""; position: absolute; left: 22%; bottom: -6px; width: 10px; height: 10px; background: #fff; border: solid rgba(79,127,99,.28); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
 .fx-b1 { top: -2%; left: 10%; animation-delay: 1.4s; }
 .fx-b2 { top: 20%; right: -7%; animation-delay: 3.9s; }
@@ -57,7 +57,7 @@
 }
 
 @media (max-width: 760px) {
-  .fx-bubble { font-size: 12.5px; }
+  .fx-bubble { font-size: 13.5px; }
   .fx-b2 { right: -2%; }
   .fx-b3 { left: -3%; }
   .fx-b4 { right: 0; }
@@ -93,7 +93,7 @@
 }
 
 /* ---------- 下層ページのFV（トップと同じ組み立て・2026-10-17） ---------- */
-.sub-crumb { margin: 0 0 16px; font-size: 12.5px; color: #6b7068; }
+.sub-crumb { margin: 0 0 16px; font-size: 13.5px; color: #6b7068; }
 .sub-crumb a { color: #3d6a50; font-weight: 700; }
 .sub-crumb span[aria-hidden] { margin: 0 .5em; opacity: .55; }
 .hero.is-sub h1 { font-size: clamp(26px, 3.1vw, 42px); }

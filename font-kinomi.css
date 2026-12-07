@@ -43,5 +43,5 @@ body { font-weight: 500; }
 /* 明朝は字幅が広く、スマホで「コミュニケーション」がカードからはみ出すので、絵を上・文字を下に */
 @media (max-width: 480px) {
   html body .d2-areas-s li { flex-direction: column; text-align: center; padding: 14px 8px; gap: 8px; }
-  html body .d2-areas-s b { font-size: 14px; letter-spacing: 0; }
+  html body .d2-areas-s b { font-size: 16px; letter-spacing: 0; }
 }

@@ -30,7 +30,7 @@ html.dy-intro .dy-loader { display: flex; position: fixed; inset: 0; z-index: 99
 
 /* 名前 */
 html body .dy-loader .dy-name { margin: 24px 0 6px; font-family: var(--g-mincho, serif) !important; font-weight: 600; font-size: clamp(22px, 3vw, 29px); letter-spacing: .16em; color: #2f3430; opacity: 0; animation: dy-fade 1.2s ease 1.75s forwards; }
-html body .dy-loader .dy-en { margin: 0; font-size: 11px; letter-spacing: .32em; color: #6b7068; opacity: 0; animation: dy-fade 1.2s ease 2.1s forwards; }
+html body .dy-loader .dy-en { margin: 0; font-size: 13.5px; letter-spacing: .32em; color: #6b7068; opacity: 0; animation: dy-fade 1.2s ease 2.1s forwards; }
 @keyframes dy-fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
 /* 出ていく（2026-10-17 直し：丸い穴をやめ、トップへ途切れずにつなぐ）
