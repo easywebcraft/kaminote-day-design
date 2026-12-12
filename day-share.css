@@ -9,8 +9,14 @@
 html body .tv-sec { padding-block: clamp(48px, 5.4vw, 72px); }
 html body .tv-sec-tight { padding-block: clamp(40px, 4.4vw, 56px); }
 html body .dw-sec { padding-block: clamp(48px, 5.4vw, 72px); }
-/*    ご利用までの流れ → 基本理念 → よくある質問 → お知らせ は同じ地の色が続き、間が2倍に空いて見えていた。続きの章は上を詰める */
-html body :is(#values, #faq, #news) { padding-top: clamp(20px, 2.6vw, 36px); }
+/*    ご利用までの流れ → 基本理念 → よくある質問 → お知らせ は同じ地の色が続き、章の区切りが見えなかった。
+      白とベージュを交互にして区切る（2026-12-13。前は上の余白を詰めていたが、かえって境目がなくなった） */
+/*    事業所（ベージュ）→ 活動の様子（白）→ ことばのちがい → 流れ → 基本理念 → 質問 → お知らせ → 保育園の案内（白）の順に交互 */
+html body #flow, html body #faq { background: #fff; }
+html body #multi, html body #values, html body #news { background: var(--dw-pale, #f8f5ee); }
+/*    白い地になった「よくある質問」：白い丸ボタンの形が見えないので枠を付け、薄すぎて見えなかった「Q」に色を付ける */
+html body #faq .dw-btn.is-o { border: 1px solid #d9d2c6; }
+html body #faq .q { color: var(--dw-green, #3c7a58); opacity: 1; }
 html body .tv-head { margin-bottom: clamp(26px, 3vw, 40px); }
 
 /* 2. 活動の様子：保育園の「園の様子」と同じ、ゆっくり左へ流れる写真の帯（動きは gallery.js。トップは拡大しない） */
