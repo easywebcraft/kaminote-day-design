@@ -1,0 +1,57 @@
+/* =====================================================================
+   保育園サイト（~/kaminote-design）から横展開した見た目（2026-12-12）
+   1. 余白を詰める      2. 活動の様子（写真が流れる帯）      3. 支援の特徴に番号
+   4. 小さい文字を上げる 5. 保育園サイトへの案内カード
+   ・顔の加工の見比べは fv-mask-switch.js（このファイルとは別）
+   ===================================================================== */
+
+/* 1. 余白：章の上下が最大116pxずつ空いて間延びしていた。保育園サイトと同じくらいに詰める */
+html body .tv-sec { padding-block: clamp(48px, 5.4vw, 72px); }
+html body .tv-sec-tight { padding-block: clamp(40px, 4.4vw, 56px); }
+html body .dw-sec { padding-block: clamp(48px, 5.4vw, 72px); }
+/*    ご利用までの流れ → 基本理念 → よくある質問 → お知らせ は同じ地の色が続き、間が2倍に空いて見えていた。続きの章は上を詰める */
+html body :is(#values, #faq, #news) { padding-top: clamp(20px, 2.6vw, 36px); }
+html body .tv-head { margin-bottom: clamp(26px, 3vw, 40px); }
+
+/* 2. 活動の様子：保育園の「園の様子」と同じ、ゆっくり左へ流れる写真の帯（動きは gallery.js。トップは拡大しない） */
+.kg { --kg-w: clamp(300px, 26vw, 360px); --kg-gap: 24px; --kg-r: 18px; }
+.kg .tv-head { margin-bottom: clamp(26px, 3vw, 38px); }
+.kg .tv-lead { margin: 14px auto 0; max-width: 40em; }
+.kg-viewport { position: relative; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; cursor: grab; outline: none; -webkit-user-select: none; user-select: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 clamp(20px, 4vw, 64px), #000 calc(100% - clamp(20px, 4vw, 64px)), transparent 100%);
+          mask-image: linear-gradient(90deg, transparent 0, #000 clamp(20px, 4vw, 64px), #000 calc(100% - clamp(20px, 4vw, 64px)), transparent 100%); }
+.kg-viewport::-webkit-scrollbar { display: none; }
+.kg-viewport.is-dragging { cursor: grabbing; }
+.kg-viewport:focus-visible { box-shadow: inset 0 0 0 3px rgba(239, 143, 62, .5); border-radius: 12px; }
+.kg-track { display: flex; gap: var(--kg-gap); width: max-content; margin: 0; padding: 4px var(--kg-gap) 8px 0; list-style: none; }
+.kg-item { flex: none; width: var(--kg-w); margin: 0; }
+.kg-open { display: block; width: 100%; border-radius: var(--kg-r); background: #efe9dd; overflow: hidden; }
+.kg-open img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: var(--pos, 50% 50%); -webkit-user-drag: none; pointer-events: none; }
+.kg-cap { margin: 12px 2px 0; }
+html body .kg-cap span { display: inline-block; padding: 3px 12px; border-radius: 999px; background: var(--coral-soft, #fdead6); font-size: 14.5px; font-weight: 600; letter-spacing: .06em; color: #a85a24; }
+@media (max-width: 1000px) { .kg { --kg-w: clamp(280px, 38vw, 340px); --kg-gap: 20px; } }
+@media (max-width: 700px) { .kg { --kg-w: 80vw; --kg-gap: 14px; --kg-r: 16px; } }
+
+/* 3. 支援の特徴：保育園の「4つの特徴」と同じく、左上に番号・右にアイコン、文は左そろえ */
+#features .tv-col { text-align: left; }
+.tv-col-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+html body .tv-num { font-family: var(--dw-mincho, serif) !important; font-style: italic; font-size: clamp(30px, 3vw, 40px); line-height: 1; letter-spacing: .02em; color: var(--c, #ef8f3e); }
+#features .tv-col-top .tv-circle { width: 64px; height: 64px; margin-bottom: 0; }
+#features .tv-col-top .tv-circle .tv-ic { width: 30px; height: 30px; }
+
+/* 4. 小さかった文字を上げる（13.5px → 14.5〜15px）：PCの上のメニュー・フッター。保育園サイトの 2026-12-12 と同じ */
+/*    PCのメニューは幅1400px以上だけ。1280pxでは左上の施設名が「かみのてKIDS・SMI…」と切れたため */
+@media (min-width: 1400px) { html body .head .gnav > a, html body .head .gdrop-t { font-size: 14.5px !important; } }
+html body .foot h4, html body .foot li a, html body .foot .foot-addr { font-size: 15px !important; }
+html body .foot .foot-sub, html body .foot .copy, html body .foot .copy * { font-size: 14px !important; }
+
+/* 5. 保育園サイトへの案内カード（保育園サイトにも同じ形でデイへの案内がある） */
+.sx-sec { padding-block: clamp(40px, 4.6vw, 60px); background: #fff; }
+.sx-card { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); align-items: center; gap: clamp(20px, 3vw, 40px); width: min(920px, calc(100% - 40px)); margin-inline: auto; padding: 18px; border: 1px solid var(--line, #e3e9e4); border-radius: 20px; background: #fff; color: inherit; text-decoration: none; transition: border-color .2s, transform .2s; }
+.sx-card:hover { border-color: var(--coral, #f5a25a); transform: translateY(-2px); }
+.sx-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; }
+html body .sx-en { display: block; margin-bottom: 6px; font-size: 13.5px; font-weight: 700; letter-spacing: .22em; color: var(--dw-green, #4e9c72); }
+html body .sx-t { margin: 0 0 8px; font-family: var(--dw-mincho, serif) !important; font-size: clamp(20px, 2vw, 24px); font-weight: 600; letter-spacing: .06em; line-height: 1.5; }
+html body .sx-d { margin: 0 0 14px; font-size: 16px; line-height: 1.9; }
+html body .sx-go { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+@media (max-width: 700px) { .sx-card { grid-template-columns: minmax(0, 1fr); } }

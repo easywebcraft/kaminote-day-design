@@ -857,7 +857,21 @@
   "k847": "5つの領域を",
   "k848": "あそびと生活の中で",
   "k849": "ご利用開始までの",
-  "k850": "5つのステップ"
+  "k850": "5つのステップ",
+  "k851": "ページが見つかりません",
+  "k852": "お探しのページは、移動したか、なくなった可能性があります。",
+  "k853": "トップページへ / Home",
+  "k854": "活動の様子",
+  "k855": "季節の行事や、毎日のあそび・活動の様子です。",
+  "k856": "夏のプール遊び",
+  "k857": "ホットケーキ作り",
+  "k858": "大縄の運動あそび",
+  "k859": "絵本の読み聞かせ",
+  "k860": "ひらがなの学習",
+  "k861": "ホールでの制作活動",
+  "k862": "絵カードを使った活動",
+  "k863": "かみのて保育園・かみのて今渡保育園・ハンズオブガッド保育園の3つの園があります。",
+  "k864": "保育園のサイトを見る"
  },
  "en": {
   "k000": "This is <b>Design A</b>. The photos are stand-ins to convey the mood, and the centre details are quoted from the current website. Text and photos will be replaced.",
@@ -1703,7 +1717,21 @@
   "k788": "Open map",
   "k789": "<b>Not sure which to choose?</b>Both offer the same services and hours; only the location and capacity differ. Call us and we will help you decide.",
   "k790": "Call 0574-66-3513",
-  "k803": "A and K Co., Ltd. (Representative Director: Atsushi Kanematsu)<br>3-11 Imawatari, Kani, Gifu 509-0207 / TEL 0574-66-3511 (head office)"
+  "k803": "A and K Co., Ltd. (Representative Director: Atsushi Kanematsu)<br>3-11 Imawatari, Kani, Gifu 509-0207 / TEL 0574-66-3511 (head office)",
+  "k851": "Page not found",
+  "k852": "The page you are looking for may have been moved or removed.",
+  "k853": "Back to Home",
+  "k854": "Our Activities",
+  "k855": "Seasonal events and our everyday play and activities.",
+  "k856": "Summer pool play",
+  "k857": "Making pancakes",
+  "k858": "Exercise play with a big rope",
+  "k859": "Picture book reading",
+  "k860": "Learning hiragana",
+  "k861": "Craft activity in the hall",
+  "k862": "Activity with picture cards",
+  "k863": "We run three nurseries: Kaminote Nursery, Kaminote Imawatari Nursery and Hands of God Nursery.",
+  "k864": "Visit the nursery website"
  },
  "pt": {
   "k000": "Este é o <b>Plano A</b>. As fotos são apenas de referência, para dar a ideia, e as informações das unidades foram citadas do site atual. Textos e fotos serão substituídos.",
@@ -2549,7 +2577,21 @@
   "k788": "Abrir mapa",
   "k789": "<b>Em dúvida sobre qual escolher?</b>Os serviços e o horário são os mesmos; mudam apenas o endereço e o número de vagas. Ligue para nós e ajudamos você a decidir.",
   "k790": "Ligar para 0574-66-3513",
-  "k803": "A and K Co., Ltd. (Diretor representante: Atsushi Kanematsu)<br>3-11 Imawatari, Kani, Gifu 509-0207 / TEL 0574-66-3511 (sede)"
+  "k803": "A and K Co., Ltd. (Diretor representante: Atsushi Kanematsu)<br>3-11 Imawatari, Kani, Gifu 509-0207 / TEL 0574-66-3511 (sede)",
+  "k851": "Página não encontrada",
+  "k852": "A página que você procura pode ter sido movida ou removida.",
+  "k853": "Voltar ao início",
+  "k854": "Nossas atividades",
+  "k855": "Eventos sazonais e nossas brincadeiras e atividades do dia a dia.",
+  "k856": "Brincadeiras na piscina no verão",
+  "k857": "Fazendo panquecas",
+  "k858": "Brincadeira de movimento com corda grande",
+  "k859": "Leitura de livros ilustrados",
+  "k860": "Aprendendo hiragana",
+  "k861": "Atividade de artesanato no salão",
+  "k862": "Atividade com cartões ilustrados",
+  "k863": "Temos três creches: Creche Kaminote, Creche Kaminote Imawatari e Creche Hands of God.",
+  "k864": "Ver o site das creches"
  }
 };
 
